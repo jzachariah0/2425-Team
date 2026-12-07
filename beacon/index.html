@@ -6,158 +6,210 @@
     <title>Beacon · Hera</title>
     <meta
       name="description"
-      content="Hera Beacon is a handheld search-and-rescue sensing device that helps first responders find people in rubble and low-visibility conditions."
+      content="Hera Beacon — a handheld device that lets first responders find survivors through walls and debris."
     />
     <link rel="icon" href="/media/brand/hera-favicon.ico?v=20260918b" sizes="any" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/media/brand/hera-favicon-32.png?v=20260918b" />
-    <link rel="apple-touch-icon" href="/media/brand/apple-touch-icon.png?v=20260918b" />
     <link rel="stylesheet" href="/site.css" />
+    <style>
+      .beacon-hero {
+        min-height: 72svh;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 140px clamp(20px, 4vw, 62px) 72px;
+        background: #090a0a;
+        color: #f5f5f4;
+      }
+      .beacon-hero h1 {
+        margin: 0 0 18px;
+        font-size: clamp(56px, 10vw, 120px);
+        font-weight: 700;
+        letter-spacing: -.055em;
+        line-height: .92;
+      }
+      .beacon-hero p {
+        margin: 0;
+        max-width: 40rem;
+        font-size: clamp(18px, 1.8vw, 28px);
+        letter-spacing: -.025em;
+        color: rgba(245,245,244,.82);
+        line-height: 1.25;
+      }
+      .beacon-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+      .beacon-actions a.get-started { width: auto; padding: 0 28px; }
+      .ghost-link {
+        display: grid;
+        place-items: center;
+        height: 46px;
+        padding: 0 22px;
+        border: 1px solid rgba(255,255,255,.35);
+        color: #f5f5f4;
+        text-decoration: none;
+      }
+      .ghost-link:hover { background: #f7f7f6; color: #202024; }
+      .story {
+        background: #f5f5f3;
+        color: #19191f;
+        padding: clamp(72px, 9vw, 140px) clamp(20px, 4vw, 62px);
+      }
+      .story h2 {
+        margin: 0 0 24px;
+        font-size: clamp(36px, 4.2vw, 72px);
+        font-weight: 400;
+        letter-spacing: -.05em;
+        line-height: 1.02;
+        max-width: 18ch;
+      }
+      .story p {
+        margin: 0;
+        max-width: 46rem;
+        font-size: clamp(18px, 1.6vw, 26px);
+        line-height: 1.3;
+        letter-spacing: -.02em;
+      }
+      .story p + p { margin-top: 18px; }
+      .muted { color: #77777a; }
+      .stack-list {
+        list-style: none;
+        margin: 48px 0 0;
+        padding: 0;
+        border-top: 1px solid rgba(25,25,31,.14);
+      }
+      .stack-list li {
+        display: grid;
+        grid-template-columns: minmax(7rem, 12rem) 1fr;
+        gap: 12px;
+        padding: 18px 0;
+        border-bottom: 1px solid rgba(25,25,31,.14);
+        font-size: clamp(16px, 1.3vw, 20px);
+      }
+      .stack-list span:first-child {
+        font-size: 12px;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        color: #727278;
+        font-weight: 700;
+        padding-top: 5px;
+      }
+    </style>
   </head>
   <body>
-    <header class="site-nav">
-      <a class="site-nav__brand" href="/">
-        <img class="site-nav__mark" src="/media/brand/hera-mark-white.png" alt="" width="28" height="28" />
-        <span class="site-nav__name">Hera</span>
+    <header class="progress-topnav">
+      <a class="brand" href="/">
+        <svg class="hera-mark" viewBox="0 0 32 40" fill="none" aria-hidden="true" style="width:24px;height:30px">
+          <path d="M16 14 L2.86 8.62 A13.2 13.2 0 0 1 16 0.8 Z" fill="currentColor" stroke="none" opacity="0.55" />
+          <path d="M4.57 7.4 A13.2 13.2 0 1 1 4.57 20.6" />
+          <path d="M8.86 10.28 A9.2 9.2 0 1 1 8.86 17.72" />
+          <path d="M13.14 13.16 A5.2 5.2 0 1 1 13.14 14.84" />
+          <circle cx="16" cy="14" r="1.4" fill="currentColor" stroke="none" />
+        </svg>
+        <span>Hera</span>
       </a>
-      <ul class="site-nav__links">
-        <li><a href="/">Hera</a></li>
-        <li><a href="/beacon/" aria-current="page">Beacon</a></li>
-        <li><a href="/progress/">Progress</a></li>
-      </ul>
+      <nav class="links" aria-label="Primary">
+        <a href="/">Hera</a>
+        <a href="/beacon/" aria-current="page">Beacon</a>
+        <a href="/progress/">Progress</a>
+      </nav>
     </header>
 
     <main>
-      <section class="product-hero">
-        <div class="wrap">
-          <p class="earmark" style="margin-bottom: 1rem">Hera Beacon</p>
-          <h1 class="product-hero__title">Beacon</h1>
-          <p class="product-hero__dek">
-            A handheld sensing device for first responders — millimeter-wave radar,
-            on-device detection, and a live path toward command.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn--solid" href="#system">How it works</a>
-            <a class="btn btn--ghost" href="/progress/">Progress</a>
-          </div>
+      <section class="beacon-hero">
+        <h1>Beacon</h1>
+        <p>
+          A handheld device that lets first responders find survivors through walls and debris —
+          60&nbsp;GHz radar, edge processing, and live uplink to Fleet Command.
+        </p>
+        <div class="beacon-actions">
+          <a class="get-started" href="#architecture">System architecture</a>
+          <a class="ghost-link" href="/progress/">Progress</a>
         </div>
       </section>
 
-      <section class="band band--light" id="system">
-        <div class="wrap">
-          <p class="earmark" style="margin-bottom: 1rem">System</p>
-          <h2 class="band__title">From the rubble to the command post.</h2>
-          <ol class="system-steps">
-            <li class="system-step">
-              <span class="system-step__num">Sense</span>
-              <div>
-                <h3 class="system-step__title">Millimeter-wave radar</h3>
-                <p class="system-step__copy">
-                  Beacon uses the TI IWR6843AOPEVM for core sensing — qualified mmWave
-                  silicon chosen so the team can focus on vital-sign extraction and the
-                  handheld unit instead of designing a custom RF front end.
-                </p>
-              </div>
-            </li>
-            <li class="system-step">
-              <span class="system-step__num">Carry</span>
-              <div>
-                <h3 class="system-step__title">Handheld, not throwable</h3>
-                <p class="system-step__copy">
-                  Physical rescue always requires a responder to approach the survivor.
-                  Beacon stays with the operator, with detection shown on the device itself.
-                </p>
-              </div>
-            </li>
-            <li class="system-step">
-              <span class="system-step__num">Detect</span>
-              <div>
-                <h3 class="system-step__title">On-device detections</h3>
-                <p class="system-step__copy">
-                  The team has a functioning build with detections on screen. Firmware,
-                  signal processing, and display work continue to isolate targets and
-                  improve accuracy.
-                </p>
-              </div>
-            </li>
-            <li class="system-step">
-              <span class="system-step__num">Link</span>
-              <div>
-                <h3 class="system-step__title">Offload when the network is thin</h3>
-                <p class="system-step__copy">
-                  Field sites often lack Wi‑Fi and have limited cellular. LoRa is the
-                  leading candidate under active range testing for getting data off the
-                  device in remote conditions.
-                </p>
-              </div>
-            </li>
-            <li class="system-step">
-              <span class="system-step__num">Command</span>
-              <div>
-                <h3 class="system-step__title">Live path to a command center</h3>
-                <p class="system-step__copy">
-                  A live cloud backend on AWS IoT Core is a core goal of Hera Beacon —
-                  real-time data from the handheld unit reaching command is central to
-                  what the product is for. Hardware remains the near-term priority.
-                </p>
-              </div>
-            </li>
-          </ol>
-        </div>
+      <section class="story">
+        <h2>The survivor rescuers miss is the one who cannot call out.</h2>
+        <p>
+          Cameras need line of sight. Microphones need a voice.
+          <span class="muted">Hera Beacon needs neither.</span>
+        </p>
+        <p>
+          In one semester, Team 2425 built a handheld 60&nbsp;GHz radar that finds people through
+          walls and reads heart rate without contact — all processed at the edge, on the device,
+          so it works with no internet or cell service. When a link is available, it streams
+          results live to a cloud command center.
+        </p>
+        <ul class="stack-list">
+          <li><span>Sensing</span><span>TI IWR6843ISK · 60–64 GHz FMCW radar</span></li>
+          <li><span>Compute</span><span>Heltec LoRa 32 V3 · ESP32-S3 + SX1262</span></li>
+          <li><span>Display</span><span>4.0″ touch · live target view</span></li>
+          <li><span>Power</span><span>3000 mAh LiPo · 2.5 hours at full load</span></li>
+          <li><span>Uplink</span><span>915 MHz LoRa · AWS IoT Core · Fleet Command</span></li>
+          <li><span>Edge path</span><span>Transmit → Range FFT → Doppler FFT → Track → Vital signs (±5 BPM)</span></li>
+        </ul>
       </section>
 
-      <section class="band band--dark" id="stack">
-        <div class="wrap">
-          <p class="earmark" style="margin-bottom: 1rem">Stack</p>
-          <h2 class="band__title">What we committed to.</h2>
-          <ul class="spec-rows">
-            <li>
-              <span class="spec-key">Sensing</span>
-              <span class="spec-val">TI IWR6843AOPEVM millimeter-wave radar</span>
-            </li>
-            <li>
-              <span class="spec-key">Form factor</span>
-              <span class="spec-val">Handheld Beacon with on-device display</span>
-            </li>
-            <li>
-              <span class="spec-key">Compute</span>
-              <span class="spec-val">Module stack for Senior Design 1 — ESP32 / XIAO working track; final board open</span>
-            </li>
-            <li>
-              <span class="spec-key">Cloud</span>
-              <span class="spec-val">AWS IoT Core for the fleet path; local POC dashboard for early proof</span>
-            </li>
-            <li>
-              <span class="spec-key">Offload</span>
-              <span class="spec-val">LoRa under evaluation for remote connectivity</span>
-            </li>
-            <li>
-              <span class="spec-key">Open</span>
-              <span class="spec-val">PCB laminate (FR4 vs Rogers) pending RF testing through rebar-reinforced concrete</span>
-            </li>
-          </ul>
-        </div>
+      <section class="media-band" id="architecture" aria-label="System architecture">
+        <img
+          src="/media/poster/architecture.png"
+          alt="Hera Beacon system architecture: handheld unit, field-to-command AWS path, and on-device signal processing"
+          width="1600"
+          height="900"
+        />
       </section>
 
-      <section class="band band--light">
-        <div class="wrap" style="max-width: 40rem">
-          <p class="earmark" style="margin-bottom: 1rem">Next</p>
-          <h2 class="band__title">See what the team is shipping.</h2>
-          <p class="product-next__copy">
-            Briefings, decisions, milestones, and working links live on the progress log.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn--ink" href="/progress/">Open Progress</a>
-            <a class="btn btn--ghost-on-light" href="/">Back to Hera</a>
-          </div>
-        </div>
+      <section class="media-band" aria-label="Exploded assembly">
+        <img
+          src="/media/poster/exploded-assembly.png"
+          alt="Exploded view of Hera Beacon enclosure, battery, PCB stack, and display"
+          width="1600"
+          height="900"
+        />
+      </section>
+
+      <section class="media-band" aria-label="Founders edition PCB">
+        <img
+          src="/media/poster/pcb-founders.png"
+          alt="Hera Founder’s Edition Board for Team 2425"
+          width="1600"
+          height="900"
+        />
+      </section>
+
+      <section class="media-band" aria-label="Fleet Command dashboard">
+        <img
+          src="/media/poster/fleet-command.png"
+          alt="Hera Fleet Command dashboard showing live transmitter TX-D93C with two people detected"
+          width="1600"
+          height="900"
+        />
+      </section>
+
+      <section class="results-section">
+        <h2>From concept to field-tested device.</h2>
+        <table class="results-table">
+          <thead>
+            <tr><th>Date</th><th>Milestone</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Sep 23</td><td>Working radar prototype in 2 weeks</td></tr>
+            <tr><td>Sep 30</td><td>Upgraded to TI 60 GHz radar · 16× finer resolution</td></tr>
+            <tr><td>Oct 14</td><td>PDR with live hardware demo</td></tr>
+            <tr><td>Oct 21</td><td>Hera V1 assembled: radar, display, battery</td></tr>
+            <tr><td>Nov 4</td><td>CDR · final design, parts sourced</td></tr>
+            <tr><td>Nov 5</td><td>Custom PCB designed and fabricated · detected people through doors and walls</td></tr>
+            <tr><td>Dec 3</td><td>Live on AWS · heart rate within ±5 BPM, fully contactless</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="blueprint-section" aria-label="Product blueprint">
+        <img
+          class="blueprint-image"
+          src="/media/karp/hera-beacon-blueprint.png"
+          alt="Hera Beacon product blueprint"
+          width="1672"
+          height="941"
+        />
       </section>
     </main>
-
-    <footer class="site-footer">
-      <div class="wrap site-footer__row">
-        <p class="earmark">Hera Beacon · 2425 Team</p>
-        <p class="earmark"><a href="/">Hera</a> · <a href="/progress/">Progress</a></p>
-      </div>
-    </footer>
   </body>
 </html>

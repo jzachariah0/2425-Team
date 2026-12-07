@@ -53,11 +53,14 @@ Site constraints: static hosting only; no fabricated awards, partners, metrics, 
 ## Evidence on Hand
 
 - Brand marks and favicons: `media/brand/`
-- Hero still: `media/hero-still.jpg`
+- Karpt/Palantir-style landing assets and hero videos: `media/karp/`, `videos/`
+- Expo poster source: `Hera_Beacon_Team2425_Poster-7.pptx` (extracted into `media/poster/`)
+- Poster facts in use: 16× finer than Gen 1; ±5 BPM contactless HR; 5–8 m through walls; LoRa 9 mi rural / 1–3 mi urban; 2.5 hr battery; &lt; $350/unit; live AWS Fleet Command; field tests through doors, walls, cars, fences, trees, simulated rubble
+- Architecture, exploded assembly, PCB, Fleet Command screenshots: `media/poster/`
 - Team photos: `media/team/*.jpg`
 - Status content, decisions, mission, links: `data.json`
-- No customer testimonials, press, or production deployment claims exist; do not invent them.
-- Device product photography beyond the hero still may be added later into labeled slots.
+- Mentor: Dr. Neal Skinner
+- Visual reference / direct inspiration: https://github.com/zetasilent/karp.git
 
 ## Product Principles
 

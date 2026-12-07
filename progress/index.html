@@ -4,93 +4,69 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Progress · Hera</title>
-    <meta
-      name="description"
-      content="Hera status report — briefings, decisions, milestones, and team links for 2425 Team."
-    />
+    <meta name="description" content="Hera status report — briefings, decisions, milestones, and team links for 2425 Team." />
     <link rel="icon" href="/media/brand/hera-favicon.ico?v=20260918b" sizes="any" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/media/brand/hera-favicon-32.png?v=20260918b" />
-    <link rel="apple-touch-icon" href="/media/brand/apple-touch-icon.png?v=20260918b" />
     <link rel="stylesheet" href="/site.css" />
   </head>
   <body data-lock-title="1">
-    <div class="progress-hero-bg" aria-hidden="true">
-      <img class="progress-hero-bg__still" src="/media/hero-still.jpg" alt="" />
-      <canvas id="scene"></canvas>
-      <div class="progress-hero-bg__veil"></div>
-    </div>
-
-    <header class="site-nav">
-      <a class="site-nav__brand" href="/">
-        <img class="site-nav__mark" src="/media/brand/hera-mark-white.png" alt="" width="28" height="28" />
-        <span class="site-nav__name">Hera</span>
+    <header class="progress-topnav">
+      <a class="brand" href="/">
+        <svg class="hera-mark" viewBox="0 0 32 40" fill="none" aria-hidden="true" style="width:24px;height:30px">
+          <path d="M16 14 L2.86 8.62 A13.2 13.2 0 0 1 16 0.8 Z" fill="currentColor" stroke="none" opacity="0.55" />
+          <path d="M4.57 7.4 A13.2 13.2 0 1 1 4.57 20.6" />
+          <path d="M8.86 10.28 A9.2 9.2 0 1 1 8.86 17.72" />
+          <path d="M13.14 13.16 A5.2 5.2 0 1 1 13.14 14.84" />
+          <circle cx="16" cy="14" r="1.4" fill="currentColor" stroke="none" />
+        </svg>
+        <span>Hera</span>
       </a>
-      <ul class="site-nav__links">
-        <li><a href="/">Hera</a></li>
-        <li><a href="/beacon/">Beacon</a></li>
-        <li><a href="/progress/" aria-current="page">Progress</a></li>
-      </ul>
+      <nav class="links" aria-label="Primary">
+        <a href="/">Hera</a>
+        <a href="/beacon/">Beacon</a>
+        <a href="/progress/" aria-current="page">Progress</a>
+      </nav>
     </header>
 
-    <div class="page">
-      <header class="progress-header">
-        <p class="earmark" id="project-tag">2425 Team</p>
-        <h1 class="headline" id="project-name" data-lock="1">Progress</h1>
-        <p class="dek" id="project-desc"></p>
-        <nav class="section-nav" aria-label="Sections">
-          <a href="#briefing">Briefing</a>
-          <a href="#decisions">Decisions</a>
-          <a href="#links">Links</a>
-          <a href="#mission">Mission</a>
-          <a href="#team">Team</a>
-          <a href="#milestones">Milestones</a>
-        </nav>
-      </header>
+    <div class="progress-page">
+      <p style="margin:0 0 8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9a9a9e" id="project-tag">2425 Team</p>
+      <h1 id="project-name" data-lock="1">Progress</h1>
+      <p class="dek" id="project-desc"></p>
+      <nav class="progress-nav-links" aria-label="Sections">
+        <a href="#briefing">Briefing</a>
+        <a href="#decisions">Decisions</a>
+        <a href="#links">Links</a>
+        <a href="#mission">Mission</a>
+        <a href="#team">Team</a>
+        <a href="#milestones">Milestones</a>
+      </nav>
 
       <main>
-        <section class="section" id="briefing" data-reveal>
-          <h2 class="section__title earmark">Briefing</h2>
+        <section class="progress-section" id="briefing" data-reveal>
+          <h2>Briefing</h2>
           <div class="briefing" id="briefing-block"></div>
         </section>
-
-        <section class="section" id="decisions" data-reveal>
-          <h2 class="section__title earmark">Decisions</h2>
-          <div class="tbd" id="decisions-list">
-            <p class="tbd__label earmark">TBD</p>
-            <p class="tbd__copy">No decisions logged yet.</p>
-          </div>
+        <section class="progress-section" id="decisions" data-reveal>
+          <h2>Decisions</h2>
+          <div class="tbd" id="decisions-list"><p class="tbd__copy">No decisions logged yet.</p></div>
         </section>
-
-        <section class="section" id="links" data-reveal>
-          <h2 class="section__title earmark">Links</h2>
+        <section class="progress-section" id="links" data-reveal>
+          <h2>Links</h2>
           <div class="links" id="links-row"></div>
         </section>
-
-        <section class="section section--mission" id="mission">
-          <div class="mission-shell">
-            <h2 class="section__title earmark">Mission</h2>
-            <p class="mission-statement" id="mission-copy" aria-live="polite"></p>
-          </div>
+        <section class="progress-section section--mission" id="mission">
+          <h2>Mission</h2>
+          <p class="mission-statement" id="mission-copy" aria-live="polite"></p>
         </section>
-
-        <section class="section" id="team" data-reveal>
-          <h2 class="section__title earmark">Team</h2>
+        <section class="progress-section" id="team" data-reveal>
+          <h2>Team</h2>
           <div class="team-grid" id="team-grid"></div>
         </section>
-
-        <section class="section" id="milestones" data-reveal>
-          <h2 class="section__title earmark">Milestones</h2>
-          <div class="tbd" id="timeline">
-            <p class="tbd__label earmark">TBD</p>
-            <p class="tbd__copy">Milestones will be posted here.</p>
-          </div>
+        <section class="progress-section" id="milestones" data-reveal>
+          <h2>Milestones</h2>
+          <div class="tbd" id="timeline"><p class="tbd__copy">Milestones will be posted here.</p></div>
         </section>
       </main>
-
-      <footer class="footer">
-        <p class="earmark">Internal</p>
-        <p class="earmark" id="footer-stamp"></p>
-      </footer>
+      <p class="footer-stamp" id="footer-stamp"></p>
     </div>
 
     <script type="application/json" id="hera-data">
@@ -98,28 +74,28 @@
   "project": {
     "name": "Hera Command Center",
     "tagline": "2425 Team",
-    "description": "Next-generation search-and-rescue sensing device.",
-    "updated": "2026-11-11"
+    "description": "A handheld device that lets first responders find survivors through walls and debris.",
+    "updated": "2026-12-07"
   },
   "mission": {
     "segments": [
       {
-        "text": "Hera builds "
+        "text": "Hera Beacon lets first responders "
       },
       {
-        "text": "sensing systems",
+        "text": "find survivors",
         "muted": true
       },
       {
-        "text": " that help first responders find people in rubble and low-visibility conditions."
+        "text": " through walls and debris \u2014 edge radar, vital signs, and live command."
       }
     ]
   },
   "briefing": {
-    "body": "We have a functioning device. The build is packed, and the screen is showing detections. Current action items: Ridwan is programming CCS and UniFlash for better person detection with custom firmware. Fawaz is getting LoRa working on the ESP32, along with heat-set inserts and the 3D model. Josh is syncing LoRa data with the cloud for a live dashboard with device data and identifiers. Faris is handling digital signal processing and the config file after Ridwan, focused on isolating targets and improving accuracy, including AirTag-like tracking technology. Faizan is working on DLP and display graphics and drivers, targeting 30 to 60 FPS, also toward AirTag-like tracking. All tasks are tracked on our Jira Kanban board.",
+    "body": "Expo-ready. Hera Beacon finds people through walls and debris with TI 60 GHz radar, contactless heart rate within \u00b15 BPM, edge processing on-device, LoRa uplink, and live AWS Fleet Command. Field-tested across Richardson, TX through cars, fences, building walls, dense trees, and simulated rubble.",
     "author": "Joshua Zachariah",
     "role": "Team Lead",
-    "date": "2026-11-11"
+    "date": "2026-12-07"
   },
   "decisions": [
     {
@@ -279,13 +255,6 @@
     }
   ]
 }
-    </script>
-    <script type="importmap">
-      {
-        "imports": {
-          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
-        }
-      }
     </script>
     <script type="module" src="/app.js"></script>
   </body>

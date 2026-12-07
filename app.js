@@ -1,5 +1,3 @@
-import * as THREE from "three";
-
 const $ = (sel, root = document) => root.querySelector(sel);
 
 async function loadData() {
@@ -355,9 +353,10 @@ function initReveal() {
   nodes.forEach((n) => io.observe(n));
 }
 
-function initScene() {
+async function initScene() {
   const canvas = $("#scene");
   if (!canvas) return () => {};
+  const THREE = await import("three");
 
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const isMobile = window.matchMedia("(max-width: 640px)").matches;
@@ -621,7 +620,7 @@ function initScene() {
 async function boot() {
   let dispose = () => {};
   try {
-    dispose = initScene();
+    dispose = await initScene();
     const data = await loadData();
     renderProject(data.project);
     renderBriefing(data.briefing);

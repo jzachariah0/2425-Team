@@ -3,201 +3,193 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Hera</title>
+    <title>Hera | See Through Walls. Save Lives.</title>
     <meta
       name="description"
-      content="Hera builds sensing systems that help first responders find people in rubble and low-visibility conditions."
+      content="Hera Beacon is a handheld 60 GHz radar that finds people through walls and debris and reads heart rate without contact."
     />
-    <link rel="icon" href="media/brand/hera-favicon.ico?v=20260918b" sizes="any" />
-    <link rel="icon" type="image/png" sizes="32x32" href="media/brand/hera-favicon-32.png?v=20260918b" />
-    <link rel="apple-touch-icon" href="media/brand/apple-touch-icon.png?v=20260918b" />
-    <link rel="stylesheet" href="site.css" />
+    <link rel="icon" href="/media/brand/hera-favicon.ico?v=20260918b" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/media/brand/hera-favicon-32.png?v=20260918b" />
+    <link rel="apple-touch-icon" href="/media/brand/apple-touch-icon.png?v=20260918b" />
+    <link rel="stylesheet" href="/site.css" />
   </head>
   <body>
-    <header class="site-nav">
-      <a class="site-nav__brand" href="/">
-        <img class="site-nav__mark" src="media/brand/hera-mark-white.png" alt="" width="28" height="28" />
-        <span class="site-nav__name">Hera</span>
+    <main class="hero">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-video-stack" id="hero-videos" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <header class="nav-shell">
+        <a class="brand" href="/" aria-label="Hera home">
+          <svg class="hera-mark" viewBox="0 0 32 40" fill="none" aria-hidden="true">
+            <path d="M16 14 L2.86 8.62 A13.2 13.2 0 0 1 16 0.8 Z" fill="currentColor" stroke="none" opacity="0.55" />
+            <path d="M4.57 7.4 A13.2 13.2 0 1 1 4.57 20.6" />
+            <path d="M8.86 10.28 A9.2 9.2 0 1 1 8.86 17.72" />
+            <path d="M13.14 13.16 A5.2 5.2 0 1 1 13.14 14.84" />
+            <circle cx="16" cy="14" r="1.4" fill="currentColor" stroke="none" />
+            <g class="hera-mark-gem" stroke-width="1.4">
+              <path d="M7.6 28.4 12 30.8 7.6 33.2 3.2 30.8Z" />
+              <path d="M3.2 30.8 7.6 38.4 12 30.8" />
+              <path d="M7.6 28.4 7.6 38.4" />
+            </g>
+          </svg>
+          <span>Hera</span>
+        </a>
+
+        <div class="nav-actions">
+          <a class="get-started" href="#get-started">Get Started</a>
+          <div class="icon-group">
+            <a class="icon-button" href="/progress/" aria-label="Progress">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="10" cy="10" r="6.6" />
+                <path d="m15 15 5.4 5.4" />
+              </svg>
+            </a>
+            <button class="icon-button menu-button" type="button" aria-label="Open menu" data-menu-open>
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="hero-copy">
+        <h1>
+          See Through Walls.
+          <br />
+          Save Lives.
+        </h1>
+        <p>Locate survivors human eyes can’t find</p>
+      </div>
+
+      <a class="down-arrow" href="#mission" aria-label="Continue to our mission">
+        <span></span>
       </a>
-      <ul class="site-nav__links">
-        <li><a href="/" aria-current="page">Hera</a></li>
-        <li><a href="/beacon/">Beacon</a></li>
-        <li><a href="/progress/">Progress</a></li>
-      </ul>
-    </header>
-
-    <main>
-      <section class="landing-hero">
-        <div class="landing-hero__media" aria-hidden="true">
-          <img class="landing-hero__still" src="media/hero-still.jpg" alt="" />
-          <div class="landing-hero__veil"></div>
-        </div>
-        <div class="wrap landing-hero__content">
-          <div class="landing-hero__brand">
-            <img
-              class="landing-hero__mark"
-              src="media/brand/hera-mark-white.png"
-              alt=""
-              width="68"
-              height="68"
-            />
-            <p class="landing-hero__wordmark">Hera</p>
-          </div>
-          <h1 class="landing-hero__claim">Find people through rubble.</h1>
-          <p class="landing-hero__support">
-            Sensing systems for first responders working in debris and low-visibility conditions.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn--solid" href="/beacon/">Explore Beacon</a>
-            <a class="btn btn--ghost" href="/progress/">Progress</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="band band--dark">
-        <div class="wrap">
-          <h2 class="band__title">Built for the scene, not the slide deck.</h2>
-          <ul class="cap-list">
-            <li>
-              <a href="/beacon/">
-                <span class="cap__index">Sense</span>
-                <span>
-                  <span class="cap__label">Millimeter-wave sensing</span>
-                  <p class="cap__hint">TI radar silicon reads motion and vital signs through debris.</p>
-                </span>
-                <span class="cap__arrow" aria-hidden="true">→</span>
-              </a>
-            </li>
-            <li>
-              <a href="/beacon/">
-                <span class="cap__index">Carry</span>
-                <span>
-                  <span class="cap__label">Handheld for responders</span>
-                  <p class="cap__hint">Beacon stays with the operator who has to reach the survivor.</p>
-                </span>
-                <span class="cap__arrow" aria-hidden="true">→</span>
-              </a>
-            </li>
-            <li>
-              <a href="/beacon/">
-                <span class="cap__index">Detect</span>
-                <span>
-                  <span class="cap__label">Detection on the device</span>
-                  <p class="cap__hint">A working unit with detections on screen — hardware first.</p>
-                </span>
-                <span class="cap__arrow" aria-hidden="true">→</span>
-              </a>
-            </li>
-            <li>
-              <a href="/beacon/">
-                <span class="cap__index">Link</span>
-                <span>
-                  <span class="cap__label">Path to command</span>
-                  <p class="cap__hint">Live data toward a command center is a core goal, not a prop.</p>
-                </span>
-                <span class="cap__arrow" aria-hidden="true">→</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="band band--light" id="mission">
-        <div class="wrap mission-block">
-          <p class="earmark" style="margin-bottom: 1rem">Mission</p>
-          <p class="mission-statement" id="mission-copy" aria-live="polite">
-            <span class="mission-statement__word" data-i="0">Hera</span>
-            <span class="mission-statement__word" data-i="1">builds</span>
-            <span class="mission-statement__word mission-statement__word--muted" data-i="2">sensing</span>
-            <span class="mission-statement__word mission-statement__word--muted" data-i="3">systems</span>
-            <span class="mission-statement__word" data-i="4">that</span>
-            <span class="mission-statement__word" data-i="5">help</span>
-            <span class="mission-statement__word" data-i="6">first</span>
-            <span class="mission-statement__word" data-i="7">responders</span>
-            <span class="mission-statement__word" data-i="8">find</span>
-            <span class="mission-statement__word" data-i="9">people</span>
-            <span class="mission-statement__word" data-i="10">in</span>
-            <span class="mission-statement__word" data-i="11">rubble</span>
-            <span class="mission-statement__word" data-i="12">and</span>
-            <span class="mission-statement__word" data-i="13">low-visibility</span>
-            <span class="mission-statement__word" data-i="14">conditions.</span>
-          </p>
-        </div>
-      </section>
-
-      <section class="band band--deep" id="team">
-        <div class="wrap">
-          <p class="earmark" style="margin-bottom: 1rem">2425 Team</p>
-          <h2 class="band__title">The people behind Hera.</h2>
-          <div class="team-grid" id="team-grid">
-            <article class="person" style="--i:0">
-              <div class="person__media">
-                <img class="person__photo" src="media/team/joshua.jpg" alt="Joshua Zachariah" loading="lazy" />
-              </div>
-              <p class="person__major earmark">CE</p>
-              <h3 class="person__name">Joshua Zachariah</h3>
-              <p class="person__role">Team Lead, TPM Software</p>
-            </article>
-            <article class="person" style="--i:1">
-              <div class="person__media">
-                <img class="person__photo" src="media/team/abdullah.jpg" alt="Abdullah Adnan" loading="lazy" />
-              </div>
-              <p class="person__major earmark">CE</p>
-              <h3 class="person__name">Abdullah Adnan</h3>
-              <p class="person__role">TPM Hardware and Embedded Systems</p>
-            </article>
-            <article class="person" style="--i:2">
-              <div class="person__media">
-                <img class="person__photo" src="media/team/faizan.jpg" alt="Faizan Kalam" loading="lazy" />
-              </div>
-              <p class="person__major earmark">CE</p>
-              <h3 class="person__name">Faizan Kalam</h3>
-              <p class="person__role">Radar Firmware Engineer, Scribe</p>
-            </article>
-            <article class="person" style="--i:3">
-              <div class="person__media">
-                <img class="person__photo" src="media/team/ridwan.jpg" alt="Ridwan Shakoor" loading="lazy" />
-              </div>
-              <p class="person__major earmark">CE</p>
-              <h3 class="person__name">Ridwan Shakoor</h3>
-              <p class="person__role">Systems Integration and Wireless Engineer</p>
-            </article>
-            <article class="person" style="--i:4">
-              <div class="person__media">
-                <img class="person__photo" src="media/team/fawaz.jpg" alt="Fawaz Syed" loading="lazy" />
-              </div>
-              <p class="person__major earmark">EE</p>
-              <h3 class="person__name">Fawaz Syed</h3>
-              <p class="person__role">Power Systems Engineer</p>
-            </article>
-            <article class="person" style="--i:5">
-              <div class="person__media">
-                <img class="person__photo" src="media/team/faris.jpg" alt="Faris Suleiman" loading="lazy" />
-              </div>
-              <p class="person__major earmark">CE</p>
-              <h3 class="person__name">Faris Suleiman</h3>
-              <p class="person__role">ML and Signal Processing Engineer</p>
-            </article>
-            <article class="person" style="--i:6">
-              <div class="person__media">
-                <img class="person__photo" src="media/team/nicolas.jpg" alt="Nicolas Price" loading="lazy" />
-              </div>
-              <p class="person__major earmark">CE</p>
-              <h3 class="person__name">Nicolas Price</h3>
-              <p class="person__role">Electrical Lead, Mechanical Build and Wiring</p>
-            </article>
-          </div>
-        </div>
-      </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="wrap site-footer__row">
-        <p class="earmark">2425 Team · UT Dallas Senior Design</p>
-        <p class="earmark"><a href="/progress/">Status report</a></p>
-      </div>
-    </footer>
+    <section id="mission" class="mission-section" aria-labelledby="mission-title">
+      <h2 id="mission-title">
+        Our mission is to give rescue teams the ability to see through obstacles
+        and find people when visual tools cannot.
+        <span>Using millimeter-wave radar,</span>
+        Hera delivers real-time human presence and vital-sign intelligence that helps
+        responders reach survivors faster and save more lives.
+      </h2>
+    </section>
 
-    <script type="module" src="home.js"></script>
+    <section class="proof-section" aria-label="Project results">
+      <p class="proof-intro">
+        In one semester we built a handheld 60&nbsp;GHz radar that finds people through walls
+        and reads heart rate without contact. It is finished, and it works.
+      </p>
+      <ul class="proof-grid">
+        <li>
+          <span class="proof-value">16×</span>
+          <span class="proof-label">Finer resolution than Gen 1</span>
+        </li>
+        <li>
+          <span class="proof-value">±5 BPM</span>
+          <span class="proof-label">Contactless heart rate accuracy</span>
+        </li>
+        <li>
+          <span class="proof-value">5–8 m</span>
+          <span class="proof-label">Detection range through walls</span>
+        </li>
+        <li>
+          <span class="proof-value">9 mi</span>
+          <span class="proof-label">LoRa range, rural · 1–3 mi urban</span>
+        </li>
+        <li>
+          <span class="proof-value">2.5 hrs</span>
+          <span class="proof-label">Battery life under full load</span>
+        </li>
+        <li>
+          <span class="proof-value">&lt; $350</span>
+          <span class="proof-label">Build cost per unit</span>
+        </li>
+        <li>
+          <span class="proof-value">2 weeks</span>
+          <span class="proof-label">Idea to first working prototype</span>
+        </li>
+        <li>
+          <span class="proof-value">Live AWS</span>
+          <span class="proof-label">Streaming to Fleet Command</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="get-started" class="radar-section" aria-labelledby="radar-title">
+      <div class="radar-visual-card">
+        <canvas
+          id="radar-canvas"
+          width="660"
+          height="700"
+          aria-label="Interactive visualization of radar detections moving through a building layout"
+        ></canvas>
+      </div>
+      <div class="radar-copy-card">
+        <p class="radar-eyebrow">How it works</p>
+        <h2 id="radar-title">Detect people.<br />Measure vital signs.</h2>
+        <p class="radar-description">
+          Hera uses millimeter-wave (mmWave) radar to detect human presence and
+          monitor vital signs through smoke, darkness, and select physical barriers.
+          The system measures micro-movements associated with respiration and cardiac
+          activity without cameras, ambient light, or wearable devices.
+        </p>
+        <a class="radar-link" href="/beacon/">Learn more</a>
+      </div>
+    </section>
+
+    <section class="blueprint-section" aria-label="Hera Beacon product overview">
+      <img
+        class="blueprint-image"
+        src="/media/karp/hera-beacon-blueprint.png"
+        alt="Hera Beacon technical overview showing the handheld mmWave radar system, through-wall human presence mapping, and search-and-rescue capabilities"
+        width="1672"
+        height="941"
+      />
+    </section>
+
+    <section class="results-section" aria-labelledby="results-title">
+      <h2 id="results-title">Verified in the field.</h2>
+      <table class="results-table">
+        <thead>
+          <tr>
+            <th>Requirement</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Through a closed door</td><td class="ok">Demonstrated</td></tr>
+          <tr><td>Through interior walls</td><td class="ok">Demonstrated</td></tr>
+          <tr><td>Citywide field test</td><td class="ok">Demonstrated</td></tr>
+          <tr><td>Live data to AWS</td><td class="ok">Demonstrated</td></tr>
+          <tr><td>Heart rate ±5 BPM</td><td class="ok">Met</td></tr>
+          <tr><td>Simulated rubble</td><td class="ok">Demonstrated</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="media-band" aria-label="Hardware">
+      <img
+        src="/media/poster/exploded-assembly.png"
+        alt="Exploded assembly of Hera Beacon showing enclosure, battery, PCB stack, display, and front faceplate"
+        width="1672"
+        height="941"
+      />
+    </section>
+
+    <div class="site-menu" id="site-menu" hidden>
+      <div class="site-menu__panel">
+        <button class="site-menu__close" type="button" aria-label="Close menu" data-menu-close>×</button>
+        <a href="/">Hera</a>
+        <a href="/beacon/">Beacon</a>
+        <a href="/progress/">Progress</a>
+        <a href="#get-started">How it works</a>
+      </div>
+    </div>
+
+    <script type="module" src="/home.js"></script>
   </body>
 </html>

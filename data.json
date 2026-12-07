@@ -2,28 +2,28 @@
   "project": {
     "name": "Hera Command Center",
     "tagline": "2425 Team",
-    "description": "Next-generation search-and-rescue sensing device.",
-    "updated": "2026-11-11"
+    "description": "A handheld device that lets first responders find survivors through walls and debris.",
+    "updated": "2026-12-07"
   },
   "mission": {
     "segments": [
       {
-        "text": "Hera builds "
+        "text": "Hera Beacon lets first responders "
       },
       {
-        "text": "sensing systems",
+        "text": "find survivors",
         "muted": true
       },
       {
-        "text": " that help first responders find people in rubble and low-visibility conditions."
+        "text": " through walls and debris \u2014 edge radar, vital signs, and live command."
       }
     ]
   },
   "briefing": {
-    "body": "We have a functioning device. The build is packed, and the screen is showing detections. Current action items: Ridwan is programming CCS and UniFlash for better person detection with custom firmware. Fawaz is getting LoRa working on the ESP32, along with heat-set inserts and the 3D model. Josh is syncing LoRa data with the cloud for a live dashboard with device data and identifiers. Faris is handling digital signal processing and the config file after Ridwan, focused on isolating targets and improving accuracy, including AirTag-like tracking technology. Faizan is working on DLP and display graphics and drivers, targeting 30 to 60 FPS, also toward AirTag-like tracking. All tasks are tracked on our Jira Kanban board.",
+    "body": "Expo-ready. Hera Beacon finds people through walls and debris with TI 60 GHz radar, contactless heart rate within \u00b15 BPM, edge processing on-device, LoRa uplink, and live AWS Fleet Command. Field-tested across Richardson, TX through cars, fences, building walls, dense trees, and simulated rubble.",
     "author": "Joshua Zachariah",
     "role": "Team Lead",
-    "date": "2026-11-11"
+    "date": "2026-12-07"
   },
   "decisions": [
     {

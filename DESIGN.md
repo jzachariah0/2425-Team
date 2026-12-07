@@ -4,64 +4,43 @@
 
 ## Overview
 
-Hera’s public site uses Palantir’s marketing grammar as a brief-pinned canon: Alliance typography, near-black and white section flips, oversized display type at weight 400, hairline rules, square invert CTAs, and sparse accent. The product owns the copy and subject matter; the craft bar is Palantir-level restraint.
+Hera’s public site directly follows the [karp](https://github.com/zetasilent/karp) Palantir-style landing: full-viewport cinematic hero with video playlist, frosted glass nav, centered bold Helvetica Neue claims, light editorial mission, interactive radar split, and deep blueprint band. Poster proof metrics and hardware photography extend the story for expo judges.
 
 ## Color
 
-| Token | Hex | Role |
+| Token | Value | Role |
 | --- | --- | --- |
-| ink-deep | `#0D0E10` | Hero / deepest surfaces |
-| ink | `#1E2124` | Dark bands |
-| canvas | `#FFFFFF` | Light operational sections |
-| text-inverse | `#EFEFEF` | Primary text on dark |
-| text-muted | `#9B9B9B` | Captions on dark |
-| text-muted-on-light | `#636363` | Captions on light |
-| text-soft | `#B9B9B9` | Secondary on dark |
-| accent | `#4E8AF7` | Sparse signal (timeline, focus) |
-
-Dark is default for persuasion surfaces. Light bands carry mission and system narrative. No gradients as decoration beyond hero veil for legibility over photography.
+| page | `#090a0a` | Site ground |
+| white | `#f5f5f4` | Primary light text / cream accents |
+| ink | `#16161a` / `#19191f` | Text on light |
+| mission | `#f5f5f3` | Light editorial band |
+| radar ground | `#ededed` | Product split band |
+| blueprint | `#071928` | Hardware band |
+| accent signal | `#4e8af7` | Progress timeline only |
 
 ## Typography
 
-- **Alliance No.2** — display, claims, product names, captions (tracked uppercase earmarks)
-- **Alliance No.1** — body, navigation, buttons
-- Display weight stays **400**; hierarchy comes from size and tracking (−0.02em to −0.04em)
-- Captions: ~10px, uppercase, ~0.05em tracking
+System stack: `"Helvetica Neue", Helvetica, Arial, sans-serif` (matching karp). Hierarchy via size and tracking, not weight gymnastics — hero H1 at 700; section titles often 400 at large scale.
 
-Self-hosted under `/fonts/Alliance/`.
+## Layout & components
 
-## Layout
-
-- Max width ~80rem; horizontal padding `clamp(1.25rem, 4vw, 2.5rem)`
-- Sticky top nav across `/`, `/beacon/`, `/progress/`
-- Hero budget: brand, one claim, one support line, CTA pair, full-bleed still
-- Capability / spec content as hairline rows, not card grids
-- Section rhythm: dark ↔ light flip
-
-## Components
-
-- **Square buttons** — solid invert on hover; ghost outline variant; ink variant on light bands
-- **Capability / link rows** — 1px rules, wipe-feel hover via background lift and arrow nudge
-- **Team grid** — photo tiles with hairline borders; staggered reveal
-- **Progress log** — data-driven briefing, decisions, links, mission scrub, milestones
-
-## Motion
-
-1. Hero still slow drift (disabled under `prefers-reduced-motion`)
-2. Hero copy rise-in on load
-3. Mission word scrub on scroll; team/person reveal on intersect
+- Floating glass `nav-shell` (12px radius, blur, inset highlights)
+- Wide light `Get Started` CTA + dual icon cluster
+- Hero video crossfade playlist with desert still fallback
+- Mission: large paragraph with muted span
+- Proof metric grid from expo poster
+- Radar: black canvas card + white copy card
+- Blueprint / poster media bands full-bleed with hairline borders
+- Results tables on cream
 
 ## Surfaces
 
-| Route | Mode | Job |
-| --- | --- | --- |
-| `/` | Persuade | Judge-facing Hera brand landing |
-| `/beacon/` | Persuade | Beacon product / system story |
-| `/progress/` | Read | Status report relocated from former homepage |
+| Route | Job |
+| --- | --- |
+| `/` | Karp-faithful flagship + poster proof |
+| `/beacon/` | Product deep dive with poster architecture / hardware / Fleet Command |
+| `/progress/` | Status log under same glass nav chrome |
 
-## Assets
+## Motion
 
-- Brand marks: `media/brand/`
-- Hero still: `media/hero-still.jpg`
-- Team photos: `media/team/`
-- Do not invent customer proof imagery
+Hero video playlist crossfade; interactive radar canvas; menu overlay. Respect `prefers-reduced-motion`.
