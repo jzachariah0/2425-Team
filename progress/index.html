@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Progress · Hera</title>
+    <meta
+      name="description"
+      content="Hera status report — briefings, decisions, milestones, and team links for 2425 Team."
+    />
+    <link rel="icon" href="/media/brand/hera-favicon.ico?v=20260918b" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/media/brand/hera-favicon-32.png?v=20260918b" />
+    <link rel="apple-touch-icon" href="/media/brand/apple-touch-icon.png?v=20260918b" />
+    <link rel="stylesheet" href="/site.css" />
+  </head>
+  <body data-lock-title="1">
+    <div class="progress-hero-bg" aria-hidden="true">
+      <img class="progress-hero-bg__still" src="/media/hero-still.jpg" alt="" />
+      <canvas id="scene"></canvas>
+      <div class="progress-hero-bg__veil"></div>
+    </div>
+
+    <header class="site-nav">
+      <a class="site-nav__brand" href="/">
+        <img class="site-nav__mark" src="/media/brand/hera-mark-white.png" alt="" width="28" height="28" />
+        <span class="site-nav__name">Hera</span>
+      </a>
+      <ul class="site-nav__links">
+        <li><a href="/">Hera</a></li>
+        <li><a href="/beacon/">Beacon</a></li>
+        <li><a href="/progress/" aria-current="page">Progress</a></li>
+      </ul>
+    </header>
+
+    <div class="page">
+      <header class="progress-header">
+        <p class="earmark" id="project-tag">2425 Team</p>
+        <h1 class="headline" id="project-name" data-lock="1">Progress</h1>
+        <p class="dek" id="project-desc"></p>
+        <nav class="section-nav" aria-label="Sections">
+          <a href="#briefing">Briefing</a>
+          <a href="#decisions">Decisions</a>
+          <a href="#links">Links</a>
+          <a href="#mission">Mission</a>
+          <a href="#team">Team</a>
+          <a href="#milestones">Milestones</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="section" id="briefing" data-reveal>
+          <h2 class="section__title earmark">Briefing</h2>
+          <div class="briefing" id="briefing-block"></div>
+        </section>
+
+        <section class="section" id="decisions" data-reveal>
+          <h2 class="section__title earmark">Decisions</h2>
+          <div class="tbd" id="decisions-list">
+            <p class="tbd__label earmark">TBD</p>
+            <p class="tbd__copy">No decisions logged yet.</p>
+          </div>
+        </section>
+
+        <section class="section" id="links" data-reveal>
+          <h2 class="section__title earmark">Links</h2>
+          <div class="links" id="links-row"></div>
+        </section>
+
+        <section class="section section--mission" id="mission">
+          <div class="mission-shell">
+            <h2 class="section__title earmark">Mission</h2>
+            <p class="mission-statement" id="mission-copy" aria-live="polite"></p>
+          </div>
+        </section>
+
+        <section class="section" id="team" data-reveal>
+          <h2 class="section__title earmark">Team</h2>
+          <div class="team-grid" id="team-grid"></div>
+        </section>
+
+        <section class="section" id="milestones" data-reveal>
+          <h2 class="section__title earmark">Milestones</h2>
+          <div class="tbd" id="timeline">
+            <p class="tbd__label earmark">TBD</p>
+            <p class="tbd__copy">Milestones will be posted here.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p class="earmark">Internal</p>
+        <p class="earmark" id="footer-stamp"></p>
+      </footer>
+    </div>
+
+    <script type="application/json" id="hera-data">
+{
+  "project": {
+    "name": "Hera Command Center",
+    "tagline": "2425 Team",
+    "description": "Next-generation search-and-rescue sensing device.",
+    "updated": "2026-11-11"
+  },
+  "mission": {
+    "segments": [
+      {
+        "text": "Hera builds "
+      },
+      {
+        "text": "sensing systems",
+        "muted": true
+      },
+      {
+        "text": " that help first responders find people in rubble and low-visibility conditions."
+      }
+    ]
+  },
+  "briefing": {
+    "body": "We have a functioning device. The build is packed, and the screen is showing detections. Current action items: Ridwan is programming CCS and UniFlash for better person detection with custom firmware. Fawaz is getting LoRa working on the ESP32, along with heat-set inserts and the 3D model. Josh is syncing LoRa data with the cloud for a live dashboard with device data and identifiers. Faris is handling digital signal processing and the config file after Ridwan, focused on isolating targets and improving accuracy, including AirTag-like tracking technology. Faizan is working on DLP and display graphics and drivers, targeting 30 to 60 FPS, also toward AirTag-like tracking. All tasks are tracked on our Jira Kanban board.",
+    "author": "Joshua Zachariah",
+    "role": "Team Lead",
+    "date": "2026-11-11"
+  },
+  "decisions": [
+    {
+      "date": "2026-10-05",
+      "decision": "A live cloud backend is a core goal of Hera Beacon",
+      "reason": "A live AWS IoT Core backend is part of the core scope, not a later add on. This supersedes the framing in the Sep 17 POC dashboard entry, which deferred cloud work until multiple deployed units needed centralized aggregation. Following Dr. Skinner's guidance, hardware remains the near term priority, so cloud work is sequenced behind getting the handheld unit working. Real time data from the handheld unit reaching a command center is central to what Hera Beacon is for, so presenting it as a simulated concept undersold the project."
+    },
+    {
+      "date": "2026-10-05",
+      "decision": "Final compute platform",
+      "reason": "TI radar module is confirmed. ESP32 / XIAO is the working track for Senior Design 1, and Qualcomm's Arduino UNO Q is under parallel evaluation. The final board is not committed."
+    },
+    {
+      "date": "2026-10-05",
+      "decision": "Physical build approach",
+      "reason": "Committed for Senior Design 1: a sub board and module stack, not a custom bare microprocessor board. The approach for the final product is still open, driven partly by sourcing constraints."
+    },
+    {
+      "date": "2026-10-05",
+      "decision": "PCB laminate, FR4 or Rogers",
+      "reason": "Open. Pending empirical RF testing through rebar reinforced concrete."
+    },
+    {
+      "date": "2026-09-18",
+      "decision": "Hera Beacon is handheld, not throwable",
+      "reason": "The team's POC direction, an individual display on the device itself, confirmed handheld as the working design. Reasoning: physical rescue always requires a responder to eventually approach the survivor directly, so an operator carried device does not introduce a fundamentally new category of risk beyond what rescue already requires. Open item for testing: detection range and signal penetration through debris draw on the same power budget, so whether the device's realistic standoff distance provides a meaningful safety margin over close range needs empirical validation. This is part of the RF and rebar characterization already planned."
+    },
+    {
+      "date": "2026-09-17",
+      "decision": "Use TI IWR6843AOPEVM for core sensing",
+      "reason": "Chosen over designing a custom RF front end. Millimeter wave RF front end design requires specialized test equipment and multi week PCB fabrication cycles, and a single layout error can leave the device with no working sensor at all. Using qualified TI radar silicon lets the team put its engineering effort into vital sign extraction, system integration, and the handheld unit itself, which mirrors how commercial radar vital sign products are typically built."
+    },
+    {
+      "date": "2026-09-17",
+      "decision": "POC dashboard runs locally, not through AWS",
+      "reason": "Standing up real AWS infrastructure, device certificates, IAM permissions, an actual cloud connected dashboard, is genuine additional engineering work that does not serve what the POC is actually meant to prove, that the sensors and display pipeline work. A local dashboard the ESP32 serves on its own WiFi network proves the same core capability and is faster to build, which matters given the deadline. AWS remains the settled choice for the real fleet system later, once multiple deployed units actually need centralized data aggregation."
+    },
+    {
+      "date": "2026-09-17",
+      "decision": "Use AWS as the cloud provider for Hera",
+      "reason": "Google discontinued its equivalent service, Cloud IoT Core, back in 2023, so AWS is the only one of the two that still has a real, purpose built product for connecting and managing sensor devices at all. The team also already has direct AWS IoT Core experience from a prior project."
+    },
+    {
+      "date": "2026-09-17",
+      "decision": "How do we get data off the device in remote locations where WiFi is unavailable and cellular is limited?",
+      "reason": "Open. Need a connectivity and offload plan for field deployments with weak or no network. Update, Oct 5, 2026: LoRa is now the leading candidate and is under active range testing. Still open, not committed."
+    }
+  ],
+  "milestones": [
+    {
+      "id": "poc-demo",
+      "label": "POC and demo dashboard finished",
+      "date": "2026-09-22"
+    }
+  ],
+  "links": [
+    {
+      "id": "slack",
+      "label": "Slack",
+      "subtitle": "Workspace",
+      "url": "https://join.slack.com/t/seniordesign-yhw5719/shared_invite/zt-48tuyz492-LtYze1a8qfKvy2xpES4fEA"
+    },
+    {
+      "id": "kanban",
+      "label": "Kanban",
+      "subtitle": "Jira",
+      "url": "https://utdallas-senior-design.atlassian.net/?continue=https%3A%2F%2Futdallas-senior-design.atlassian.net%2Fwelcome%2Fsoftware%3FprojectId%3D10001&atlOrigin=eyJpIjoiMDQ1MjM1Y2VmMGFhNDJhODljMmE1NGYwOGRjYTk1MGIiLCJwIjoiamlyYS1zb2Z0d2FyZSJ9"
+    },
+    {
+      "id": "drive",
+      "label": "OneDrive",
+      "subtitle": "Files",
+      "url": "https://cometmail-my.sharepoint.com/:f:/g/personal/jsz230000_utdallas_edu/IgDmrOsArL9HSb7y2PLh6oCAAXWii7ajYXEgHmXqQNspsZc?e=7NxKR4"
+    },
+    {
+      "id": "charter",
+      "label": "Team Charter",
+      "subtitle": "Document",
+      "url": "https://cometmail-my.sharepoint.com/:f:/g/personal/jsz230000_utdallas_edu/IgDmrOsArL9HSb7y2PLh6oCAAXWii7ajYXEgHmXqQNspsZc?e=WAQZG4"
+    },
+    {
+      "id": "proposal",
+      "label": "Proposal",
+      "subtitle": "Document",
+      "url": "https://cometmail-my.sharepoint.com/:w:/g/personal/jsz230000_utdallas_edu/IQBysDJ1m_eNR41QMMj0pWeiAcAQXL3fFCQbfYokDEHH2jQ?e=B9DAur"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "subtitle": "Repository",
+      "url": "https://github.com/jzachariah0/hera"
+    }
+  ],
+  "team": [
+    {
+      "name": "Joshua Zachariah",
+      "major": "CE",
+      "role": "Team Lead, TPM Software",
+      "email": "jsz230000@utdallas.edu",
+      "phone": "(469) 858-5532",
+      "linkedin": "https://www.linkedin.com/in/joshzachariah/",
+      "photo": "/media/team/joshua.jpg"
+    },
+    {
+      "name": "Abdullah Adnan",
+      "major": "CE",
+      "role": "TPM Hardware and Embedded Systems",
+      "email": "ata230001@utdallas.edu",
+      "phone": "(469) 352-1793",
+      "linkedin": "https://www.linkedin.com/in/abdulla-h/",
+      "photo": "/media/team/abdullah.jpg"
+    },
+    {
+      "name": "Faizan Kalam",
+      "major": "CE",
+      "role": "Radar Firmware Engineer, Scribe",
+      "email": "fxk220010@utdallas.edu",
+      "phone": "(469) 562-1271",
+      "linkedin": "https://www.linkedin.com/in/kalamfaizan/",
+      "photo": "/media/team/faizan.jpg"
+    },
+    {
+      "name": "Ridwan Shakoor",
+      "major": "CE",
+      "role": "Systems Integration and Wireless Engineer, Finance",
+      "email": "rxs220092@utdallas.edu",
+      "phone": "(469) 594-5828",
+      "linkedin": "https://www.linkedin.com/in/ridwanshakoor/",
+      "photo": "/media/team/ridwan.jpg"
+    },
+    {
+      "name": "Fawaz Syed",
+      "major": "EE",
+      "role": "Power Systems Engineer",
+      "email": "fos230002@utdallas.edu",
+      "phone": "(469) 450-9281",
+      "linkedin": "https://www.linkedin.com/in/fawaz-syed-95a452337/",
+      "photo": "/media/team/fawaz.jpg"
+    },
+    {
+      "name": "Faris Suleiman",
+      "major": "CE",
+      "role": "ML and Signal Processing Engineer",
+      "email": "fms220002@utdallas.edu",
+      "phone": "(469) 369-6004",
+      "linkedin": "https://www.linkedin.com/in/faris-suleiman-344aa3289/",
+      "photo": "/media/team/faris.jpg"
+    },
+    {
+      "name": "Nicolas Price",
+      "major": "CE",
+      "role": "Electrical Lead, Mechanical Build and Wiring",
+      "email": "njp230003@utdallas.edu",
+      "phone": "(346) 970-0240",
+      "linkedin": "https://www.linkedin.com/in/nicolas-price/",
+      "photo": "/media/team/nicolas.jpg"
+    }
+  ]
+}
+    </script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+        }
+      }
+    </script>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

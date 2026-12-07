@@ -11,9 +11,22 @@ async function loadData() {
       console.warn("Embedded data parse failed", err);
     }
   }
-  const res = await fetch("./data.json", { cache: "no-store" });
-  if (!res.ok) throw new Error(`Failed to load data.json (${res.status})`);
-  return res.json();
+  const candidates = [
+    new URL("./data.json", import.meta.url).href,
+    "/data.json",
+    "../data.json",
+  ];
+  let lastErr;
+  for (const url of candidates) {
+    try {
+      const res = await fetch(url, { cache: "no-store" });
+      if (res.ok) return res.json();
+      lastErr = new Error(`Failed to load data.json (${res.status}) from ${url}`);
+    } catch (err) {
+      lastErr = err;
+    }
+  }
+  throw lastErr || new Error("Failed to load data.json");
 }
 
 function formatDate(iso) {
@@ -48,11 +61,17 @@ function escapeAttr(str) {
 }
 
 function renderProject(project) {
-  document.title = project.name;
-  $("#project-name").textContent = String(project.name || "").toUpperCase();
+  const nameEl = $("#project-name");
+  if (nameEl && !nameEl.dataset.lock) {
+    nameEl.textContent = String(project.name || "");
+  }
+  if (!document.body.dataset.lockTitle) {
+    document.title = project.name ? `${project.name} · Progress` : "Progress · Hera";
+  }
   const tag = $("#project-tag");
   if (tag) tag.textContent = project.tagline || "2425 Team";
-  $("#project-desc").textContent = project.description;
+  const desc = $("#project-desc");
+  if (desc) desc.textContent = project.description;
   const stamp = $("#footer-stamp");
   if (stamp) stamp.textContent = `${project.name}  ${formatStamp(project.updated)}`;
 }

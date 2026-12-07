@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "start": "python3 -m http.server 8080",
-    "mirror": "node server.mjs"
+    "mirror": "node server.mjs",
+    "sync-progress": "node scripts/sync-progress-data.mjs"
   },
   "engines": {
     "node": ">=20"

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beacon · Hera</title>
+    <meta
+      name="description"
+      content="Hera Beacon is a handheld search-and-rescue sensing device that helps first responders find people in rubble and low-visibility conditions."
+    />
+    <link rel="icon" href="/media/brand/hera-favicon.ico?v=20260918b" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/media/brand/hera-favicon-32.png?v=20260918b" />
+    <link rel="apple-touch-icon" href="/media/brand/apple-touch-icon.png?v=20260918b" />
+    <link rel="stylesheet" href="/site.css" />
+  </head>
+  <body>
+    <header class="site-nav">
+      <a class="site-nav__brand" href="/">
+        <img class="site-nav__mark" src="/media/brand/hera-mark-white.png" alt="" width="28" height="28" />
+        <span class="site-nav__name">Hera</span>
+      </a>
+      <ul class="site-nav__links">
+        <li><a href="/">Hera</a></li>
+        <li><a href="/beacon/" aria-current="page">Beacon</a></li>
+        <li><a href="/progress/">Progress</a></li>
+      </ul>
+    </header>
+
+    <main>
+      <section class="product-hero">
+        <div class="wrap">
+          <p class="earmark" style="margin-bottom: 1rem">Hera Beacon</p>
+          <h1 class="product-hero__title">Beacon</h1>
+          <p class="product-hero__dek">
+            A handheld sensing device for first responders — millimeter-wave radar,
+            on-device detection, and a live path toward command.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn--solid" href="#system">How it works</a>
+            <a class="btn btn--ghost" href="/progress/">Progress</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--light" id="system">
+        <div class="wrap">
+          <p class="earmark" style="margin-bottom: 1rem">System</p>
+          <h2 class="band__title">From the rubble to the command post.</h2>
+          <ol class="system-steps">
+            <li class="system-step">
+              <span class="system-step__num">Sense</span>
+              <div>
+                <h3 class="system-step__title">Millimeter-wave radar</h3>
+                <p class="system-step__copy">
+                  Beacon uses the TI IWR6843AOPEVM for core sensing — qualified mmWave
+                  silicon chosen so the team can focus on vital-sign extraction and the
+                  handheld unit instead of designing a custom RF front end.
+                </p>
+              </div>
+            </li>
+            <li class="system-step">
+              <span class="system-step__num">Carry</span>
+              <div>
+                <h3 class="system-step__title">Handheld, not throwable</h3>
+                <p class="system-step__copy">
+                  Physical rescue always requires a responder to approach the survivor.
+                  Beacon stays with the operator, with detection shown on the device itself.
+                </p>
+              </div>
+            </li>
+            <li class="system-step">
+              <span class="system-step__num">Detect</span>
+              <div>
+                <h3 class="system-step__title">On-device detections</h3>
+                <p class="system-step__copy">
+                  The team has a functioning build with detections on screen. Firmware,
+                  signal processing, and display work continue to isolate targets and
+                  improve accuracy.
+                </p>
+              </div>
+            </li>
+            <li class="system-step">
+              <span class="system-step__num">Link</span>
+              <div>
+                <h3 class="system-step__title">Offload when the network is thin</h3>
+                <p class="system-step__copy">
+                  Field sites often lack Wi‑Fi and have limited cellular. LoRa is the
+                  leading candidate under active range testing for getting data off the
+                  device in remote conditions.
+                </p>
+              </div>
+            </li>
+            <li class="system-step">
+              <span class="system-step__num">Command</span>
+              <div>
+                <h3 class="system-step__title">Live path to a command center</h3>
+                <p class="system-step__copy">
+                  A live cloud backend on AWS IoT Core is a core goal of Hera Beacon —
+                  real-time data from the handheld unit reaching command is central to
+                  what the product is for. Hardware remains the near-term priority.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="band band--dark" id="stack">
+        <div class="wrap">
+          <p class="earmark" style="margin-bottom: 1rem">Stack</p>
+          <h2 class="band__title">What we committed to.</h2>
+          <ul class="spec-rows">
+            <li>
+              <span class="spec-key">Sensing</span>
+              <span class="spec-val">TI IWR6843AOPEVM millimeter-wave radar</span>
+            </li>
+            <li>
+              <span class="spec-key">Form factor</span>
+              <span class="spec-val">Handheld Beacon with on-device display</span>
+            </li>
+            <li>
+              <span class="spec-key">Compute</span>
+              <span class="spec-val">Module stack for Senior Design 1 — ESP32 / XIAO working track; final board open</span>
+            </li>
+            <li>
+              <span class="spec-key">Cloud</span>
+              <span class="spec-val">AWS IoT Core for the fleet path; local POC dashboard for early proof</span>
+            </li>
+            <li>
+              <span class="spec-key">Offload</span>
+              <span class="spec-val">LoRa under evaluation for remote connectivity</span>
+            </li>
+            <li>
+              <span class="spec-key">Open</span>
+              <span class="spec-val">PCB laminate (FR4 vs Rogers) pending RF testing through rebar-reinforced concrete</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band band--light">
+        <div class="wrap" style="max-width: 40rem">
+          <p class="earmark" style="margin-bottom: 1rem">Next</p>
+          <h2 class="band__title">See what the team is shipping.</h2>
+          <p class="product-next__copy">
+            Briefings, decisions, milestones, and working links live on the progress log.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn--ink" href="/progress/">Open Progress</a>
+            <a class="btn btn--ghost-on-light" href="/">Back to Hera</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__row">
+        <p class="earmark">Hera Beacon · 2425 Team</p>
+        <p class="earmark"><a href="/">Hera</a> · <a href="/progress/">Progress</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

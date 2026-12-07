@@ -125,7 +125,7 @@
       "email": "jsz230000@utdallas.edu",
       "phone": "(469) 858-5532",
       "linkedin": "https://www.linkedin.com/in/joshzachariah/",
-      "photo": "media/team/joshua.jpg"
+      "photo": "/media/team/joshua.jpg"
     },
     {
       "name": "Abdullah Adnan",
@@ -134,7 +134,7 @@
       "email": "ata230001@utdallas.edu",
       "phone": "(469) 352-1793",
       "linkedin": "https://www.linkedin.com/in/abdulla-h/",
-      "photo": "media/team/abdullah.jpg"
+      "photo": "/media/team/abdullah.jpg"
     },
     {
       "name": "Faizan Kalam",
@@ -143,7 +143,7 @@
       "email": "fxk220010@utdallas.edu",
       "phone": "(469) 562-1271",
       "linkedin": "https://www.linkedin.com/in/kalamfaizan/",
-      "photo": "media/team/faizan.jpg"
+      "photo": "/media/team/faizan.jpg"
     },
     {
       "name": "Ridwan Shakoor",
@@ -152,7 +152,7 @@
       "email": "rxs220092@utdallas.edu",
       "phone": "(469) 594-5828",
       "linkedin": "https://www.linkedin.com/in/ridwanshakoor/",
-      "photo": "media/team/ridwan.jpg"
+      "photo": "/media/team/ridwan.jpg"
     },
     {
       "name": "Fawaz Syed",
@@ -161,7 +161,7 @@
       "email": "fos230002@utdallas.edu",
       "phone": "(469) 450-9281",
       "linkedin": "https://www.linkedin.com/in/fawaz-syed-95a452337/",
-      "photo": "media/team/fawaz.jpg"
+      "photo": "/media/team/fawaz.jpg"
     },
     {
       "name": "Faris Suleiman",
@@ -170,7 +170,7 @@
       "email": "fms220002@utdallas.edu",
       "phone": "(469) 369-6004",
       "linkedin": "https://www.linkedin.com/in/faris-suleiman-344aa3289/",
-      "photo": "media/team/faris.jpg"
+      "photo": "/media/team/faris.jpg"
     },
     {
       "name": "Nicolas Price",
@@ -179,7 +179,7 @@
       "email": "njp230003@utdallas.edu",
       "phone": "(346) 970-0240",
       "linkedin": "https://www.linkedin.com/in/nicolas-price/",
-      "photo": "media/team/nicolas.jpg"
+      "photo": "/media/team/nicolas.jpg"
     }
   ]
 }
