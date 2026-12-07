@@ -1,24 +1,14 @@
 # 2425 Team · Hera
 
-Flagship site for Hera / Beacon. Visual grammar follows palantir.com (Alliance fonts vendored locally).
+Flagship site for Hera Beacon. Visual language is a direct port of [zetasilent/karp](https://github.com/zetasilent/karp) (Palantir-style landing), with expo poster copy and imagery.
 
 ## Routes
 
 | Path | Purpose |
 | --- | --- |
-| `/` | Hera brand landing (expo judges) |
-| `/beacon/` | Beacon product narrative |
+| `/` | Karp-style flagship (video hero, mission, proof metrics, radar, blueprint) |
+| `/beacon/` | Product deep dive + poster architecture / hardware / Fleet Command |
 | `/progress/` | Status report (briefing, decisions, milestones) |
-
-## Edit content
-
-Status-report content lives in [`data.json`](./data.json). After editing it, sync the progress page embed:
-
-```bash
-node scripts/sync-progress-data.mjs
-```
-
-The progress page also falls back to fetching `/data.json` if the embed is missing.
 
 ## Local preview
 
@@ -26,9 +16,14 @@ The progress page also falls back to fetching `/data.json` if the embed is missi
 python3 -m http.server 8080
 ```
 
-Open http://localhost:8080
+Open http://localhost:8080 — root-absolute asset paths need a local server.
 
-Root-absolute asset paths (`/site.css`, `/fonts/...`, `/media/...`) require a local server, not `file://`.
+## Content
+
+- Status log: [`data.json`](./data.json) then `npm run sync-progress`
+- Poster assets: `media/poster/`
+- Hero videos: `videos/`
+- Karpt landing stills: `media/karp/`
 
 ## Deploy
 
